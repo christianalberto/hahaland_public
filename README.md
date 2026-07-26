@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/logo-banner.png" alt="HAALAND logo" width="220">
+  <img src="assets/logo-banner.png" alt="HAALAND logo">
 </p>
 
 <p align="center"><em>Haaland Meets Crypto · The Goal Machine on Solana</em></p>
